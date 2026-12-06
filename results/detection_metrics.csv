@@ -1,0 +1,6 @@
+detector,F1,precision,recall,FAR %,MAR %,median delay [s]
+z-score (raw sensors),0.7673,0.6955,0.8557,43.3726,14.4311,2.0
+EWMA chart (raw sensors),0.7583,0.638,0.9345,61.3962,6.5539,0.0
+PCA-SPE (features),0.7007,0.54,0.9977,98.4225,0.2271,0.0
+Isolation Forest (features),0.6232,0.6293,0.6172,42.0943,38.282,0.0
+MLP autoencoder (features),0.6967,0.5409,0.9784,96.1469,2.1611,0.0

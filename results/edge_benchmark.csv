@@ -1,0 +1,6 @@
+detector,median latency [us],p99 latency [us],model size [kB],peak inference memory [kB]
+z-score (raw sensors),3.0,3.5,0.34,7.52
+EWMA chart (raw sensors),6.71,8.13,0.36,7.89
+PCA-SPE (features),120.21,207.01,7.53,9.27
+Isolation Forest (features),2967.27,5100.32,1501.45,223.89
+MLP autoencoder (features),101.35,189.98,63.9,8.89
